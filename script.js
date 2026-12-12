@@ -1,13 +1,13 @@
 function showEvent(name) {
         document.getElementById("look-event").textContent= name; 
     } 
-let topImages=["../images/t11.png","../images/t333.png","../images/t22.png"];
+let topImages=["images/t11.png","images/t333.png","images/t22.png"];
 let topNames=["Brown Puff Top","Pink Bow Top","Green Floral Top"];
 let t=0;
-let bottomImages=["../images/b1.png","../images/b333.png","../images/b2.png"];
+let bottomImages=["images/b1.png","images/b333.png","images/b2.png"];
 let bottomNames=["Long Skirt","Star Jeans","Ruffle Skirt"];
 let b=0;
-let shoesImages=["../images/s1.png","../images/s3.png","../images/s44.png"];
+let shoesImages=["images/s1.png","images/s3.png","images/s44.png"];
 let shoesNames=["Bow Heels","Sneakers","Bow Flats"];
 let s=0;
 function changeTop(step){
