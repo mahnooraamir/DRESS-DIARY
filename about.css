@@ -1,0 +1,21 @@
+.card
+{
+    background-color:white ;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 24px 32px;
+    border: 2px solid #34481F;
+    border-radius: 28px;
+    text-align: center;
+}
+p {
+    font-family: 'Cormorant Garamond', serif;
+    color: #34481F;
+}
+h1,h2{
+    color:#34481F;
+}
+@media (max-width: 600px) {
+    .card { margin: 24px 16px; padding: 20px 18px; }
+    h1 { font-size: 1.6rem; }
+}

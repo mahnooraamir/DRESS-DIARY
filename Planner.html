@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width intial-scale=1.0"/>
+    <title>DRESS DIARY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="plan.css">
+</head>
+<script src="script.js"></script>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+        <div class="brand-title"> 
+            <span class="title">DRESS DIARY</span>
+            <span class="sub-title">Your pocket dress-up closet</span>
+        </div>
+        <nav class="menu">
+             <button type="button" id="home"onclick="window.location.href='homepage.html' ">Home</button>
+             <button type="button" id="planner" onclick="window.location.href='Planner.html' ">Planner</button>
+             <button type="button" id="lookbook" onclick="window.location.href='LookBook.html' ">LookBook</button>
+             <button type="button" id="about" onclick="window.location.href='About.html' ">About</button>
+        </nav>
+        </div>
+    </header>
+    <div class="event">
+        <span id="Event">Event:</span>
+        <input type="radio" name="eve" id="eid" onclick="showEvent('Eid Day')"><label for="eid">Eid Day</label>
+        <input type="radio" name="eve" id="farewell" onclick="showEvent('Farewell')"><label for="farewell">Farewell</label>
+        <input type="radio" name="eve" id="party" onclick="showEvent('Party')"><label for="party">Party</label>
+        <input type="radio" name="eve" id="picnic" onclick="showEvent('Picnic Day')"><label for="picnic"  >Picnic Day</label>
+    </div>
+    <div class="planner-grid">
+    <div class="cards-column">
+    <div class="card">
+         <button type="button" class="arrow" onclick="changeTop(-1)">&#8592;</button>
+         <div class="emoji-box"> <img id="top-image" src="../images/t11.png" alt="top"></div>
+         <div class="top-info">
+            <p>Top</p>
+            <h2 id="top-name">Brown Puff Top</h2>
+         </div>
+          <button type="button" class="arrow" onclick="changeTop(1)">&#8594;</button>
+    </div>
+    <div class="card">
+         <button type="button" class="arrow" onclick="changeBottom(-1)">&#8592;</button>
+         <div class="emoji-box"> <img id="bottom-image" src="../images/b1.png" alt="bottom"></div>
+         <div class="bottom-info">
+            <p>Bottom</p>
+            <h2 id="bottom-name">Long Skirt</h2>
+         </div>
+          <button type="button" class="arrow" onclick="changeBottom(1)">&#8594;</button>
+    </div>
+    <div class="card">
+         <button type="button" class="arrow" onclick="changeShoes(-1)">&#8592;</button>
+         <div class="emoji-box"><img id="shoes-image" src="../images/s1.png" alt="shoes"></div>
+         <div class="shoes-info">
+            <p>Shoes</p>
+            <h2 id="shoes-name">Bow Heels</h2>
+         </div>
+          <button type="button" class="arrow" onclick="changeShoes(1)">&#8594;</button>
+    </div>
+    </div>
+    <div class="today-look">
+        <h2>Today's Look</h2>
+        <p class="look-row">Top <b id="look-top"> Brown Shirt</b></p>
+        <p class="look-row">Bottom <b id="look-bottom">Long Skirt</b></p>
+        <p class="look-row">Shoes <b id="look-shoes">Bow Heels</b></p>
+        <p class="look-row">Event <b id=look-event>Not Selected</b></p>
+
+        <button type="button" class="save-button" onclick="saveLook()">Save to LookBook</button>
+    </div>
+    </div>
+</body>
+</html>
